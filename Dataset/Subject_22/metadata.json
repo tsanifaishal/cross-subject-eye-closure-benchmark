@@ -1,0 +1,14 @@
+{
+    "subject": "subject_22",
+    "video_path": "/Users/faishalazhar/Documents/Adaptive_Drowsiness_Detection/Dataset/Subject_22/video22.mp4",
+    "fps": 20.03001393770678,
+    "total_frames": 1253,
+    "total_duration_seconds": 62.55612222222223,
+    "calibration_duration": 15.0,
+    "k": 2.5,
+    "output_files": {
+        "features": "/Users/faishalazhar/Documents/Adaptive_Drowsiness_Detection/Dataset/Subject_22/features_auto_label.csv",
+        "thresholds": "/Users/faishalazhar/Documents/Adaptive_Drowsiness_Detection/Dataset/Subject_22/thresholds.csv",
+        "labels_per_second": "/Users/faishalazhar/Documents/Adaptive_Drowsiness_Detection/Dataset/Subject_22/labels_per_second.csv"
+    }
+}

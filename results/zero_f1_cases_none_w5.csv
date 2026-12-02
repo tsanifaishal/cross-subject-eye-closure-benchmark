@@ -1,0 +1,33 @@
+rule,model,subject
+default,adaptive_k_tuned,['Subject_43']
+default,lightgbm,['Subject_29']
+default,mlp,['Subject_29']
+default,random_forest,['Subject_29']
+default,svm_rbf,['Subject_29']
+default,xgboost,['Subject_29']
+f1_val,adaptive_k_tuned,['Subject_43']
+f1_val,cnn_lstm,['Subject_29']
+f1_val,lightgbm,['Subject_29']
+f1_val,mlp,['Subject_29']
+f1_val,random_forest,['Subject_29']
+f1_val,svm_rbf,['Subject_29']
+f1_val,xgboost,['Subject_29']
+fpr10,adaptive_k2,['Subject_28']
+fpr10,adaptive_k_tuned,"['Subject_28', 'Subject_43']"
+fpr10,fixed_ear,"['Subject_01', 'Subject_05', 'Subject_06', 'Subject_10', 'Subject_27', 'Subject_29', 'Subject_42', 'Subject_47', 'Subject_48']"
+fpr10,lightgbm,['Subject_29']
+fpr10,mlp,['Subject_29']
+fpr10,random_forest,['Subject_29']
+fpr10,svm_rbf,['Subject_29']
+fpr10,xgboost,['Subject_29']
+fpr5,adaptive_alpha_tuned,"['Subject_29', 'Subject_32']"
+fpr5,adaptive_k2,"['Subject_17', 'Subject_22', 'Subject_28', 'Subject_29', 'Subject_32', 'Subject_47']"
+fpr5,adaptive_k_tuned,"['Subject_17', 'Subject_22', 'Subject_28', 'Subject_29', 'Subject_32', 'Subject_43', 'Subject_47']"
+fpr5,fixed_ear,"['Subject_01', 'Subject_02', 'Subject_04', 'Subject_05', 'Subject_06', 'Subject_10', 'Subject_12', 'Subject_14', 'Subject_15', 'Subject_17', 'Subject_20', 'Subject_21', 'Subject_22', 'Subject_27', 'Subject_28', 'Subject_29', 'Subject_35', 'Subject_36', 'Subject_39', 'Subject_41', 'Subject_42', 'Subject_44', 'Subject_45', 'Subject_47', 'Subject_48', 'Subject_50']"
+fpr5,global_ear_opt,"['Subject_29', 'Subject_32']"
+fpr5,lightgbm,['Subject_29']
+fpr5,logreg,['Subject_29']
+fpr5,mlp,['Subject_29']
+fpr5,random_forest,['Subject_29']
+fpr5,svm_rbf,['Subject_29']
+fpr5,xgboost,['Subject_29']

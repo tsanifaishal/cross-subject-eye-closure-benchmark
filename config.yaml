@@ -1,0 +1,62 @@
+# Konfigurasi utama (sudah disesuaikan dengan format dataset Subject_XX).
+
+# Lokasi dataset. "./Dataset" = folder Dataset di samping config.yaml.
+# Kalau tidak ketemu, program mencoba lokasi di dataset_fallbacks.
+dataset_root: "./Dataset"
+dataset_fallbacks:
+  - "./Dataset"
+subject_glob: "Subject_*"
+output_dir: "results"
+
+# Nama file di tiap folder subjek
+files:
+  features: "features_auto_label.csv"   # per-frame; kolom label otomatisnya DIABAIKAN
+  manual_labels: "*_manual.csv"         # ground truth manual per detik (subject,second,label)
+  auto_labels: "labels_per_second.csv"  # label otomatis (hanya untuk perbandingan di inspect_data.py)
+  thresholds: "thresholds.csv"
+  metadata: "metadata.json"
+
+# Kolom pada file fitur per-frame
+columns:
+  time: "time_sec"
+  ear: "ear_avg"
+  frame_features: [ear_left, ear_right, ear_avg, mar, moe]
+  face_detected: "face_detected"
+
+calibration_s: 15            # cadangan kalau metadata.json tidak punya calibration_duration
+fixed_ear_threshold: 0.21    # untuk baseline threshold tetap & fitur closed_frac_fixed
+
+# Pemetaan label manual -> 0 (normal), 1 (eyes_closed), drop (tidak dijadikan target).
+# Baris "drop" tetap dipakai sebagai konteks waktu, tapi bukan sampel latih/uji.
+# Studi ini memakai FITUR MATA, jadi yawning (mulut) tidak dijadikan kelas positif.
+# Ubah yawning ke 1 atau 0 kalau mau diperlakukan lain.
+label_map:
+  normal: 0
+  eyes_closed: 1
+  yawning: drop
+  calibration: drop
+
+features:
+  # none        : fitur mentah (tanpa info subjek)
+  # calibration : fitur dinormalisasi z-score dengan statistik 15 detik kalibrasi tiap subjek
+  normalization: "none"
+
+# Satu sampel = satu detik berlabel. Model melihat `size_s` detik terakhir (termasuk detik itu, kausal).
+window:
+  size_s: 5
+
+seed: 42
+cv:
+  scheme: "loso"          # leave-one-subject-out
+  inner_val_subjects: 5   # subjek validasi untuk early stopping DL
+
+models:
+  threshold: ["fixed_ear", "global_ear_opt", "adaptive_k2", "adaptive_k_tuned", "adaptive_alpha_tuned"]
+  ml: ["logreg", "svm_rbf", "random_forest", "xgboost", "lightgbm", "mlp"]
+  dl: ["cnn1d", "lstm", "gru", "tcn", "cnn_lstm"]
+
+dl:
+  epochs: 60
+  batch_size: 64
+  lr: 0.001
+  patience: 8

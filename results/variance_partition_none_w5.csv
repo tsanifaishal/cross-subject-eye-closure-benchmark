@@ -1,0 +1,13 @@
+analysis,component,estimate,ci_lo,ci_hi,n_subjects
+all subjects,subject,0.71,0.5745,0.782,50
+all subjects,model,0.0731,0.0418,0.1658,50
+all subjects,model_family,0.0664,0.0348,0.1508,50
+all subjects,model_within_family,0.0067,0.004,0.0174,50
+all subjects,interaction_plus_error,0.217,0.166,0.2851,50
+all subjects,icc_c1,0.7503,0.649,0.8113,50
+"excluding [29, 45]",subject,0.71,0.5785,0.7815,50
+"excluding [29, 45]",model,0.0731,0.0418,0.1554,50
+"excluding [29, 45]",model_family,0.0664,0.0351,0.1423,50
+"excluding [29, 45]",model_within_family,0.0067,0.0041,0.0161,50
+"excluding [29, 45]",interaction_plus_error,0.217,0.1648,0.2877,50
+"excluding [29, 45]",icc_c1,0.7503,0.6506,0.8099,50

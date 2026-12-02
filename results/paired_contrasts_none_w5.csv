@@ -1,0 +1,10 @@
+contrast,n,mean_diff,median_diff,ci_lo,ci_hi,a_better,b_better,ties,conclusion
+DL vs ML (default),50,0.0645,0.0393,0.0427,0.0893,41,9,0,A better
+DL vs ML (F1 threshold on val),50,0.0653,0.0521,0.0467,0.0866,44,6,0,A better
+DL vs ML (FPR 5%),50,0.0689,0.0395,0.0429,0.0985,43,7,0,A better
+GRU vs LightGBM (default),50,0.0663,0.0243,0.0362,0.1011,34,11,5,A better
+GRU vs LightGBM (F1 thr. val),50,0.0539,0.0231,0.0222,0.0896,32,14,4,A better
+GRU vs LightGBM flat-seq,50,0.0089,0.0,-0.0096,0.0314,19,23,8,inconclusive
+GRU vs GRU shuffled,50,0.2025,0.151,0.1613,0.2472,50,0,0,A better
+GRU vs GRU single-second,50,0.1122,0.0796,0.083,0.1444,46,3,1,A better
+global_ear_opt vs alpha_tuned,50,0.001,0.0,-0.0041,0.0061,10,9,31,equivalent (CI within ±0.02)

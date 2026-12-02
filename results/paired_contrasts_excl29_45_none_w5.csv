@@ -1,0 +1,10 @@
+contrast,n,mean_diff_excl_29_45
+DL vs ML (default),50,0.0645
+DL vs ML (F1 threshold on val),50,0.0653
+DL vs ML (FPR 5%),50,0.0689
+GRU vs LightGBM (default),50,0.0663
+GRU vs LightGBM (F1 thr. val),50,0.0539
+GRU vs LightGBM flat-seq,50,0.0089
+GRU vs GRU shuffled,50,0.2025
+GRU vs GRU single-second,50,0.1122
+global_ear_opt vs alpha_tuned,50,0.001

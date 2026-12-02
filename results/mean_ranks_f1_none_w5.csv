@@ -1,0 +1,17 @@
+model,0
+cnn_lstm,4.97
+tcn,5.08
+gru,5.12
+cnn1d,5.23
+lstm,5.98
+lightgbm,7.37
+xgboost,7.48
+random_forest,7.88
+svm_rbf,8.97
+mlp,9.13
+logreg,9.37
+global_ear_opt,10.63
+adaptive_alpha_tuned,10.89
+adaptive_k_tuned,12.48
+adaptive_k2,12.71
+fixed_ear,12.71
